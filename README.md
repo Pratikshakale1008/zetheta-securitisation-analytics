@@ -25,3 +25,12 @@ An end-to-end **Structured Finance & Credit Risk Analytics** platform built in *
 - **BI & Data Modelling:** Microsoft Power BI Desktop (Star Schema, 6 organized DAX measure folders, What-If Parameters, Dynamic RLS)
 - **ETL & Validation:** Power Query (M), DAX Studio, Microsoft Excel Reconciliation Workbook
 - **Version Control:** Git & GitHub
+## Crisis Scenario Playbook (Page 6 Stress Arena)
+Use the interactive **PD Shock (%)** and **LGD Shock (%)** What-If slicers on **Stress Testing & Shocks** (Page 6) to evaluate portfolio resilience across these benchmark scenarios:
+
+| Scenario Name | Economic Trigger | PD Shock (%) | LGD Shock (%) | Primary Risk Focus |
+| :--- | :--- | :---: | :---: | :--- |
+| **Base Case** | Normal macro & collection baseline | `0%` | `0%` | Baseline Stage 1–3 ECL (`₹11.66M`) & excess spread (`₹899.64K`) |
+| **Moderate Stagflation** | Higher fuel/living costs & slower collections | `+15%` | `+10%` | Stage 2 migration (`30–89 DPD` / SMA roll) & prepayment drift |
+| **Rate Hike & Prepayment Shock** | Tighter credit & faster loan payoffs/refinancing | `+10%` | `+5%` | CPR/SMM speed shifts & excess spread compression |
+| **Severe Auto Credit Crisis** | Sharp employment/income stress & collateral dip | `+35%` | `+20%` | Stage 3 / `90+ DPD` NPA spike, LGD severity & tranche buffer |
